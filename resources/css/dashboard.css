@@ -8,20 +8,81 @@
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
 
-.table{
-    @apply table-auto w-full
+/** Contenedor **/
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  width: 100%;
+
+  @variant sm { max-width: 640px; }
+  @variant md { max-width: 768px; }
+  @variant lg { max-width: 1024px; }
+  @variant xl { max-width: 1280px; }
+  @variant 2xl { max-width: 1536px; }
 }
 
-.table thead tr {
-    @apply bg-gray-300
+/** Tabla **/
+.table {
+    @apply w-full text-sm text-left text-gray-500;
 }
 
-.table th,
-.table th
-{
-    @apply px-4 py-2
+.table thead {
+    @apply text-xs text-gray-700 uppercase bg-gray-50;
+}
+
+.table th {
+    @apply px-6 py-3 font-medium;
+}
+
+.table td {
+    @apply px-6 py-4;
 }
 
 .table tbody tr {
-    @apply border-b
+    @apply bg-white border-b border-gray-200 hover:bg-gray-50 transition-colors;
+}
+
+/** Botones **/
+.btn {
+    @apply inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white focus:outline-none focus:ring-2 focus:ring-offset-2 transition-colors;
+}
+.btn-sm {
+    @apply px-2.5 py-1.5 text-xs text-white rounded;
+}
+.btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 focus:ring-blue-500;
+}
+.btn-success {
+    @apply bg-green-600 hover:bg-green-700 focus:ring-green-500;
+}
+.btn-danger {
+    @apply bg-red-600 hover:bg-red-700 focus:ring-red-500;
+}
+.btn-secondary {
+    @apply bg-purple-600 hover:bg-purple-700 focus:ring-purple-500;
+}
+
+/** Cajas **/
+.error-form {
+    @apply p-3 text-sm text-red-700 bg-red-50 rounded-md border border-red-200 mt-2;
+}
+
+.status-box {
+    @apply p-3 text-sm text-green-700 bg-green-50 rounded-md border border-green-200 mt-2;
+}
+
+/** Carta **/
+.card {
+    @apply bg-white border border-gray-200 shadow-sm rounded-lg p-6;
+}
+
+/** Form **/
+/* Contenedor del Label */
+.form-label {
+    @apply block mb-1 text-sm font-medium text-gray-700;
+}
+
+/* Estilo base para todos los Inputs */
+.form-input {
+    @apply block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm py-2 px-3;
 }
