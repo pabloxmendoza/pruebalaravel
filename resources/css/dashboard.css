@@ -12,6 +12,16 @@
     @apply table-auto w-full
 }
 
-.table thead th {
+.table thead tr {
     @apply bg-gray-300
+}
+
+.table th,
+.table th
+{
+    @apply px-4 py-2
+}
+
+.table tbody tr {
+    @apply border-b
 }

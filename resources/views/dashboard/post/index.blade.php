@@ -3,8 +3,8 @@
 <div class="over-flow-x-auto">
     <table class="table">
         <thead>
-            <tr class="">
-                <th class="">ID</th>
+            <tr>
+                <th>ID</th>
                 <th>Title</th>
                 <th>Posted</th>
                 <th>Category</th>
@@ -12,7 +12,7 @@
         </thead>
         <tbody>
             @foreach ($posts as $p)
-            <tr class="border-b">
+            <tr>
                 <td>{{ $p->id }}</td>
                 <td>{{ $p->title }}</td>
                 <td>{{ $p->posted }}</td>
